@@ -27,5 +27,5 @@ ServiceNow Administrator
 ## Reference
 Implemented based on a practical ServiceNow tutorial.
 
-## Author
-Harsha Vardhan
+
+
